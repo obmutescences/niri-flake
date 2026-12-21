@@ -7,7 +7,7 @@
 
     niri-stable.url = "github:YaLTeR/niri/v25.08";
     # niri-unstable.url = "github:YaLTeR/niri";
-    niri-unstable.url = "github:obmutescences/niri?ref=window-picker";
+    niri-unstable.url = "github:obmutescences/niri?ref=dev";
 
     xwayland-satellite-stable.url = "github:Supreeeme/xwayland-satellite/v0.7";
     xwayland-satellite-unstable.url = "github:Supreeeme/xwayland-satellite";
